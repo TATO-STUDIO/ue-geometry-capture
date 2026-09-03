@@ -1,0 +1,25 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "0.1.0",
+	"FriendlyName": "Geometry Capture",
+	"Description": "Captures the active editor viewport as three aligned images: final colour, normalised scene depth and world normals. Built for feeding real engine buffers to image and video generation models so composition and object placement stay intact.",
+	"Category": "Editor",
+	"CreatedBy": "TATO STUDIO",
+	"CreatedByURL": "https://tato.studio",
+	"DocsURL": "https://github.com/bucz-co/ue-geometry-capture",
+	"MarketplaceURL": "",
+	"SupportURL": "https://github.com/bucz-co/ue-geometry-capture/issues",
+	"CanContainContent": false,
+	"IsBetaVersion": true,
+	"IsExperimentalVersion": false,
+	"Installed": false,
+	"Modules": [
+		{
+			"Name": "GeometryCapture",
+			"Type": "Editor",
+			"LoadingPhase": "Default",
+			"PlatformAllowList": [ "Win64", "Mac", "Linux" ]
+		}
+	]
+}
